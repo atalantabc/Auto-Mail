@@ -1,0 +1,7 @@
+# Contatti per Maison Éclat
+
+|  # | Nome     | Email                                                     | Intro                                                                                                                                                                                               |
+| -: | -------- | --------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|  1 | Federico | [fedecoter1907@gmail.com](mailto:fedecoter1907@gmail.com) | Ho dato un’occhiata alla vostra presenza online e penso ci sia un’ottima base per creare una presentazione più elegante, moderna e capace di valorizzare meglio l’identità della struttura.         |
+|  2 | Chicco   | [chicco.coter@gmail.com](mailto:chicco.coter@gmail.com)   | Credo che una comunicazione visiva più curata e immediata potrebbe aiutare a trasmettere meglio la qualità dell’esperienza offerta e rendere il progetto ancora più interessante per nuovi clienti. |
+|  3 | Giuli    | [giulipax502@gmail.com](mailto:giulipax502@gmail.com)     | Guardando il progetto ho pensato che ci sarebbe spazio per una presentazione digitale più coinvolgente, ordinata e ottimizzata anche per chi visita il sito principalmente da smartphone.           |
